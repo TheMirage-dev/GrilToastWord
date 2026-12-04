@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10172b" />
+    <meta
+      name="description"
+      content="Un petit royaume à explorer, imaginé pour Michelle."
+    />
+    <title>Ton royaume un monde pour ma Miche de pain</title>
+    <script type="module" crossorigin src="/assets/index-B3__PJ34.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-ChmhXvC9.css">
+  </head>
+  <body>
+    <main class="experience">
+      <div id="world" class="world" aria-label="Royaume en trois dimensions"></div>
+      <header class="topbar">
+        <a class="wordmark" href="#" aria-label="Le Royaume M, accueil">
+          <span class="wordmark__seal">M</span>
+          <span>LE ROYAUME <b>M</b></span>
+        </a>
+        <span class="topbar__note">Un monde pour ma petite amie</span>
+        <button class="sound-button" id="sound-button" type="button" aria-label="Son désactivé">
+          <span class="sound-button__dot"></span>
+          <span>SON DÉSACTIVÉ</span>
+        </button>
+      </header>
+
+      <section class="welcome" aria-labelledby="welcome-title">
+        <p class="eyebrow"><span></span> UN LIEU RIEN QU’À TOI</p>
+        <h1 id="welcome-title">Bienvenue<br />Royaume <em>Miche de pain</em></h1>
+        <p class="welcome__copy">
+          j't'ai fait un monde...Virtuel mais il est pour toi.<br />
+          fait un tour et touche les npcs.
+        </p>
+        <div class="welcome__hint"><span class="hint-icon">✳</span> FAIS GLISSER POUR EXPLORER</div>
+      </section>
+
+      <aside class="place-card" id="place-card" aria-live="polite">
+        <button class="place-card__close" id="close-card" type="button" aria-label="Fermer">×</button>
+        <p class="eyebrow" id="place-category">UN LIEU À DÉCOUVRIR</p>
+        <h2 id="place-title">Le royaume</h2>
+        <p id="place-copy">Clique sur un lieu pour en découvrir le secret.</p>
+        <section class="music-player" id="theatre-player" hidden aria-label="Lecteur musical du Théâtre">
+          <label class="music-player__label" for="theatre-track">CHOISIR UN MORCEAU</label>
+          <select class="music-player__select" id="theatre-track"></select>
+          <p class="music-player__track" id="theatre-track-name"></p>
+          <div class="music-player__controls">
+            <button type="button" id="theatre-previous" aria-label="Morceau précédent">⏮</button>
+            <button type="button" id="theatre-play" aria-label="Lire le morceau">Lecture</button>
+            <button type="button" id="theatre-next" aria-label="Morceau suivant">⏭</button>
+          </div>
+          <div class="music-player__timeline">
+            <span id="theatre-current-time">0:00</span>
+            <input id="theatre-progress" type="range" min="0" max="1000" value="0" aria-label="Position dans le morceau" />
+            <span id="theatre-duration">0:00</span>
+          </div>
+          <p class="music-player__status" id="theatre-status" role="status" aria-live="polite"></p>
+          <audio id="theatre-audio"></audio>
+        </section>
+        <img class="place-card__portrait" id="place-image" alt="Portrait de Michelle" hidden />
+        <section class="museum-library" id="museum-library" hidden aria-label="Chapitres du musée">
+          <div class="museum-library__chapters" id="museum-chapters"></div>
+          <article class="museum-story">
+            <h3 id="museum-story-title"></h3>
+            <p id="museum-story-text"></p>
+          </article>
+        </section>
+        <span class="place-card__tag" id="place-tag">HISTOIRE À VENIR</span>
+      </aside>
+
+      <div class="npc-bubble" id="npc-bubble" role="status" aria-live="polite"></div>
+
+      <footer class="footer">
+        <span>Un petit monde fait avec tendresse j't'aime trop je crois</span>
+        <span class="footer__coordinates">48° · 02° · M</span>
+      </footer>
+    </main>
+  </body>
+</html>
