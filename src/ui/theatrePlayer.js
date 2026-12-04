@@ -1,4 +1,4 @@
-const audioFiles = import.meta.glob('../../*.m4a', {
+const audioFiles = import.meta.glob('../../son/*.m4a', {
   eager: true,
   query: '?url',
   import: 'default',
